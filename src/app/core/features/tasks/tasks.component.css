@@ -1,0 +1,36 @@
+h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+}
+
+select {
+  padding: 6px 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.2s;
+}
+select:focus {
+  border-color: #007bff;
+}
+app-task-form {
+  display: block;
+  margin-bottom: 20px;
+}
+
+app-task-list {
+  display: block;
+  margin-bottom: 20px;
+}
+app-task-detail {
+  display: block;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #f9f9f9;
+}

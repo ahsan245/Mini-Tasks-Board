@@ -5,9 +5,9 @@ import { RouterOutlet } from '@angular/router';
   selector: 'app-root',
   standalone: true,
   imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  template: `
+    <h1>4D Magics Project Management</h1>
+    <router-outlet></router-outlet>
+  `
 })
-export class AppComponent {
-  title = 'task';
-}
+export class AppComponent {}

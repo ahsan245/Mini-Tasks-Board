@@ -1,0 +1,26 @@
+<h2>Task Manager</h2>
+
+<select [(ngModel)]="filter">
+  <option value="all">All</option>
+  <option value="todo">Todo</option>
+  <option value="in-progress">In-progress</option>
+  <option value="done">Done</option>
+</select>
+
+<app-task-form (create)="add($event)"></app-task-form>
+
+
+
+
+<app-task-list
+  [tasks]="tasks"
+  [filter]="filter"
+  (select)="select($event)"
+  (remove)="delete($event)">
+</app-task-list>
+
+<app-task-detail
+*ngIf="tasks"
+  [task]="selected"
+  (close)="selected = undefined">
+</app-task-detail>

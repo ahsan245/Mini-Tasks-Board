@@ -1,0 +1,6 @@
+<div *ngIf="task">
+  <h3>{{ task.title }}</h3>
+  <p>Status: {{ task.status }}</p>
+  <p>Description:{{task.description}}</p>
+  <button (click)="close.emit()">Close</button>
+</div>

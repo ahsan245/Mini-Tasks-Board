@@ -1,0 +1,29 @@
+<ul>
+  <ng-container *ngFor="let task of tasks">
+    <li
+      [ngSwitch]="filter"
+      [ngClass]="{
+        'done': task.status === 'done',
+        'in-progress': task.status === 'in-progress',
+        'todo': task.status === 'todo'
+      }"
+      (click)="select.emit(task)"
+    >
+      <ng-container *ngSwitchCase="'all'">
+        <span class="task-title">{{ task.title }} - {{ task.status }}</span>
+        <div class="actions">
+          <button (click)="taskService.toggleStatus(task); $event.stopPropagation()">Toggle</button>
+          <button (click)="remove.emit(task.id); $event.stopPropagation()">Delete</button>
+        </div>
+      </ng-container>
+
+      <ng-container *ngSwitchCase="task.status">
+        <span class="task-title">{{ task.title }} - {{ task.status }}</span>
+        <div class="actions">
+          <button (click)="taskService.toggleStatus(task); $event.stopPropagation()">Toggle</button>
+          <button (click)="remove.emit(task.id); $event.stopPropagation()">Delete</button>
+        </div>
+      </ng-container>
+    </li>
+  </ng-container>
+</ul>

@@ -1,27 +1,54 @@
-# Task
+# ✅ Task Manager App  
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.20.
+A simple **Angular standalone components project** demonstrating the use of **signals**, **effects**, **two-way binding**, and **event emitters**.  
 
-## Development server
+This project allows you to create, view, update, and delete tasks with a popup notification when a task is added successfully.  
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+---
 
-## Code scaffolding
+## 🚀 Features  
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- **Add new tasks** with a title and description.  
+- **List all tasks** with dynamic styling:  
+  - If status = `done`, the title is shown with a strikethrough.  
+- **View task details** in a separate component.  
+- **Delete tasks** individually.  
+- **Reactive state management** using Angular **Signals**.  
+- **Popup notification** (toast) when a new task is added successfully (powered by `effect`).  
+- **Standalone Components** (no `declarations` needed).  
+- Uses **EventEmitter** for communication between components.  
 
-## Build
+---
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## 🏗️ Project Structure  
 
-## Running unit tests
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+✨ Usage
 
-## Running end-to-end tests
+Enter a task title and description in the form.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+Click Add → Task gets added to the list.
 
-## Further help
+Click on a task to view details.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Click Delete to remove a task.
+
+When a task is added, a popup message Task added successfully! appears.
+
+🧩 Tech Stack
+
+Angular 16+ (Standalone Components)
+
+Signals + Effects for reactivity
+
+FormsModule for template-driven forms
+
+TypeScript
+
+🎯 Future Improvements
+
+Add task editing
+
+Add filters (show only completed/pending tasks)
+
+Persist tasks to localStorage or a backend API

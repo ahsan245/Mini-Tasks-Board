@@ -1,0 +1,7 @@
+<div *ngIf="showPopup()" class="popup">
+  ✅ Task "{{ lastCreated()?.title }}" added successfully!
+</div>
+
+<input [value]="title()" (input)="title.set($any($event.target).value)" placeholder="New task" />
+<input [value]="description()" (input)="description.set($any($event.target).value)" placeholder="Description of Task" />
+<button (click)="addTask()">Add</button>
