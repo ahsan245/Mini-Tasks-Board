@@ -2,7 +2,7 @@
 
 A simple **Angular standalone components project** demonstrating the use of **signals**, **effects**, **two-way binding**, and **event emitters**.  
 
-This project allows you to create, view, update, and delete tasks with a popup notification when a task is added successfully.  
+This project allows you to create, view, and delete tasks with a popup notification when a task is added successfully.  
 
 ---
 
